@@ -10,7 +10,7 @@ The app uses React Context for the small set of values shared across screens. Th
 
 Keep values close to the components that own their interaction: login and edit form values/errors, modal visibility and selected record, the users table's search/filter/sort/page state, transient notifications, and the ticking display date. These values do not need to be shared across the application.
 
-## Server state
+## Server state - developer 1
 
 Employee records are served by the local Express API in `server/index.js` and persisted in `server/db.json`. The React app fetches the collection through `src/api/users.js`; TanStack Query owns the cache, loading/error states, retry/refetch behavior, and mutation invalidation. The app does not copy API responses into Context or Redux.
 
