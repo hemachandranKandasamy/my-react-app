@@ -25,3 +25,13 @@ Run the query behavior tests with `node --test server/usersQuery.test.js`.
 ## Why Context
 
 The global state here is a handful of app-wide client preferences and session identity. Built-in Context plus component-local `useState` keeps ownership explicit and is sufficient at this scale. TanStack Query handles remote data separately because it manages request lifecycles and cache freshness directly.
+## User Management
+
+This feature manages employee information.
+
+Features:
+- View employees
+- Add employees
+- Edit employees
+- Delete employees
+- Search employees
