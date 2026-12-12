@@ -1,0 +1,164 @@
+{
+  "users": [
+    {
+      "name": "Eeswaran",
+      "email": "eeswaran@gmail.com",
+      "role": "salesmanager",
+      "team": "Product",
+      "status": "Active",
+      "id": 1,
+      "joined": "Nov 26, 2026",
+      "color": "violet"
+    },
+    {
+      "name": "Hemachandran K",
+      "email": "hemachandrankhemachandrank@gmail.com",
+      "role": "Software developer",
+      "team": "Engineering",
+      "status": "Active",
+      "id": 2,
+      "joined": "Nov 26, 2026",
+      "color": "violet"
+    },
+    {
+      "name": "Dinesh",
+      "email": "dinesh@gmail.com",
+      "role": "product manager",
+      "team": "Product",
+      "status": "Inactive",
+      "id": 3,
+      "joined": "Nov 26, 2026",
+      "color": "violet"
+    },
+    {
+      "name": "Jenisha",
+      "email": "jenisha@gmail.com",
+      "role": "Product designer",
+      "team": "Design",
+      "status": "Active",
+      "id": 4,
+      "joined": "Nov 26, 2026",
+      "color": "violet"
+    },
+    {
+      "name": "sam",
+      "email": "sam@gmail.com",
+      "role": "salesforce manager",
+      "team": "Marketing",
+      "status": "Inactive",
+      "id": 5,
+      "joined": "Nov 26, 2026",
+      "color": "violet"
+    },
+    {
+      "name": "Joshua",
+      "email": "joshua@gmail.com",
+      "role": "Web designer",
+      "team": "Design",
+      "status": "Active",
+      "id": 6,
+      "joined": "Nov 26, 2026",
+      "color": "violet"
+    },
+    {
+      "name": "Thomas",
+      "email": "thomas@gmail.com",
+      "role": "Data analyst",
+      "team": "Engineering",
+      "status": "Inactive",
+      "id": 7,
+      "joined": "Dec 01, 2026",
+      "color": "violet"
+    },
+    {
+      "name": "Urekha Sri",
+      "email": "urekhasri@gmail.com",
+      "role": "Marketing Manager",
+      "team": "Marketing",
+      "status": "Active",
+      "id": 8,
+      "joined": "Dec 01, 2026",
+      "color": "violet"
+    },
+    {
+      "name": "Shironika",
+      "email": "shironika@gmail.com",
+      "role": "Product marketing",
+      "team": "Marketing",
+      "status": "Pending",
+      "id": 9,
+      "joined": "Dec 01, 2026",
+      "color": "violet"
+    },
+    {
+      "name": "Bhavadarani",
+      "email": "bhavadarani@gmail.com",
+      "role": "Backend developer",
+      "team": "Engineering",
+      "status": "Active",
+      "id": 10,
+      "joined": "Dec 01, 2026",
+      "color": "violet"
+    },
+    {
+      "name": "Mukesh",
+      "email": "mukesh@gmail.com",
+      "role": "Customer Support Executive",
+      "team": "Support",
+      "status": "Active",
+      "id": 11,
+      "joined": "Dec 01, 2026",
+      "color": "violet"
+    },
+    {
+      "name": "Ananthan",
+      "email": "ananthan2@gmail.com",
+      "role": "Technical Support Engineer",
+      "team": "Support",
+      "status": "Pending",
+      "id": 12,
+      "joined": "Dec 01, 2026",
+      "color": "violet"
+    },
+    {
+      "name": "Akhil vasudevan",
+      "email": "akhil@gmail.com",
+      "role": "IT Support Specialist",
+      "team": "Support",
+      "status": "Inactive",
+      "id": 13,
+      "joined": "Dec 01, 2026",
+      "color": "violet"
+    },
+    {
+      "name": "Jaikanth",
+      "email": "jaikanth@gmail.com",
+      "role": "Digital Marketing Executive",
+      "team": "Marketing",
+      "status": "Pending",
+      "id": 14,
+      "joined": "Dec 01, 2026",
+      "color": "violet"
+    },
+    {
+      "name": "Keerthana",
+      "email": "keerthana@gmail.com",
+      "role": "SEO Specialist",
+      "team": "Marketing",
+      "status": "Inactive",
+      "id": 15,
+      "joined": "Dec 01, 2026",
+      "color": "violet"
+    },
+    {
+      "name": "John Son",
+      "email": "johnson@gmail.com",
+      "role": "Content Writer",
+      "team": "Marketing",
+      "status": "Pending",
+      "id": 16,
+      "joined": "Dec 01, 2026",
+      "color": "violet"
+    }
+  ]
+}
